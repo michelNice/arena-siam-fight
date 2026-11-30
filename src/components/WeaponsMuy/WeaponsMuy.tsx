@@ -2,7 +2,7 @@ import './WeaponsMuy.scss';
 import img from "../../assets/img/muy.jpg";
 function WeaponsMuy() {
     return (
-        <section className="weapons-muy">
+        <section id="muay-thai" className="weapons-muy">
             <div className="weapons-muy__container">
                 <div className="weapons-muy__content">
                     <article className="weapons-muy__article">
