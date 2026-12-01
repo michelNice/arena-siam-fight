@@ -59,7 +59,7 @@ function TestimonialSlider() {
     <section className="testimonial-slider" id="depoimentos">
       <div className="testimonial-slider__container">
 
-        <header className="testimonial-slider__header">
+        <header className="testimonial-slider__header"data-aos="fade-up" >
           <span className="testimonial-slider__subtitle">
             Depoimentos
           </span>
