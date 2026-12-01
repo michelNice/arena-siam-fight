@@ -4,7 +4,7 @@ function WeaponsMuy() {
     return (
         <section id="muay-thai" className="weapons-muy">
             <div className="weapons-muy__container">
-                <div className="weapons-muy__content">
+                <div className="weapons-muy__content" data-aos="fade-right">
                     <article className="weapons-muy__article">
                         <header className="weapons-muy__header">
                             <span className="weapons-muy__subtitle">Arte das 8 Armas</span>
@@ -44,7 +44,7 @@ function WeaponsMuy() {
                     </a>
                 </div>
 
-                <figure className="weapons-muy__figure">
+                <figure className="weapons-muy__figure" data-aos="fade-left">
                     <img src={img} alt="Lutadores de Muay Thai em combate" />
                 </figure>
             </div>
