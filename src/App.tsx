@@ -12,6 +12,7 @@ import WeaponsMuy from './components/WeaponsMuy/WeaponsMuy';
 import LocationAndSchedule from './components/LocationAndSchedule/LocationAndSchedule';
 import Contact from './components/Contact/Contact';
 
+import Footer from './components/Footer/Footer';
 function App() {
   useEffect(() => {
     AOS.init({
@@ -31,8 +32,10 @@ function App() {
        <TestimonialSlider />
       <LocationAndSchedule />
       <Contact />
+      <Footer />
     </>
   );
 }
 
 export default App;
+
