@@ -8,7 +8,6 @@ import TestimonialSlider from './components/TestimonialSlider/TestimonialSlider'
 import WeaponsMuy from './components/WeaponsMuy/WeaponsMuy';
 import LocationAndSchedule from './components/LocationAndSchedule/LocationAndSchedule';
 import Footer from './components/Footer/Footer';
-
 function App() {
   return (
     <>
