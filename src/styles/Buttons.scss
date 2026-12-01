@@ -2,7 +2,7 @@
 @use './Colors.scss' as *;
 
 @mixin button-base(
-  $padding: 0.6rem 1.4rem,
+   $padding: 14px 28px,
   $font-size: 0.7rem,
   $skew: -15deg
 ) {

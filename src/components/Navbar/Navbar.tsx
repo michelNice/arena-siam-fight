@@ -21,7 +21,6 @@ const Navbar = () => {
     { id: 3, label: 'MUAY THAI', href: '/muay-thai', active: false },
     { id: 4, label: 'GALERIA', href: '/galeria', active: false },
     { id: 5, label: 'NOTÍCIAS', href: '/noticias', active: false },
-    { id: 6, label: 'FRANQUIA', href: '/franquia', active: false },
   ];
 
   return (
@@ -55,12 +54,12 @@ const Navbar = () => {
         </ul>
 
         <div className="navbar__actions">
-          <button className="btn btn__primary">
-            ATLETA SIAM
-          </button>
-          <button className="btn btn__secondary">
-            AULA EXPERIMENTAL
-          </button>
+            <button className="btn btn__primary">
+              <span className="btn__inner">ATLETA SIAM</span>
+            </button>
+       <button className="btn btn__secondary">
+         <span className="btn__inner">AULA EXPERIMENTAL</span>
+       </button>
         </div>
 
         <div className="navbar__mobile-actions">
@@ -136,7 +135,5 @@ const Navbar = () => {
     </>
   );
 };
-
-//export default Navbar;
 
 export default Navbar;
