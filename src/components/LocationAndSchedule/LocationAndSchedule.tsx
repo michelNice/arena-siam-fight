@@ -69,7 +69,7 @@ function LocationAndSchedule() {
               className="location-and-schedule__button"
               onClick={handleDirectionsClick}
             >
-              COMO CHEGAR
+              <span>COMO CHEGAR</span>
             </button>
           </div>
         </div>

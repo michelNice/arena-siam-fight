@@ -1,6 +1,6 @@
 
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as buttons;
+@use '../../styles/Buttons.scss' as *;
 @use '../../styles/Mixins.scss' as mixins;
 .navbar {
   font-family: 'Oswald', sans-serif;
@@ -237,17 +237,20 @@
   &__bottom {display: none;}
 }
 
-/* Botões compartilhados */
 .btn {
-  @include buttons.button-base();
+  @include button-base(.9rem 1.75rem, .9rem, -15deg);
+
+  &__inner {
+    display: inline-block;
+    transform: skewX(15deg);
+  }
 
   &__primary {
-    @include buttons.button-primary;
+    @include button-primary;
   }
 
   &__secondary {
-    @include buttons.button-secondary;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    @include button-secondary;
   }
 }
 

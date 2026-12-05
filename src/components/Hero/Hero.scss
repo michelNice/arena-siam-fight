@@ -1,6 +1,6 @@
 
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as buttons;
+@use '../../styles/Buttons.scss' as * ;
 @use '../../styles/Mixins.scss' as mixins;
 
 .hero {
@@ -214,11 +214,7 @@
   }
 
   &__btn {
-    @include buttons.button-base(
-      0.95rem 1.8rem,
-      clamp(0.82rem, 2.2vw, 0.95rem),
-      -14deg
-    );
+        @include button-base(.9rem 1.75rem, .9rem, -15deg);
 
     /* Mantém a transição original do Hero: nenhuma transição geral */
     transition: none;
@@ -234,7 +230,9 @@
 
     /* Botão primário */
     &--primary {
-      @include buttons.button-primary;
+      @include button-base(.9rem 1.75rem, .9rem, -15deg);
+      @include button-primary;
+     
 
       &:hover {
         box-shadow: 0;
@@ -247,8 +245,8 @@
 
     /* Botão secundário */
     &--secondary {
-      @include buttons.button-secondary;
-
+      @include  button-secondary;
+        @include button-base(.9rem 1.75rem, .9rem, -15deg);
       &:hover {
         border-color: $color-primary;
         color: $color-text;
