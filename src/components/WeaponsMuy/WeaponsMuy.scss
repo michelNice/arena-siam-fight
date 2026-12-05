@@ -85,7 +85,7 @@
     }
 
     &__btn {
-        @include buttons.button-base($font-size: 0.9rem, $skew: -15deg);
+        @include button-base(.9rem 1.75rem, .9rem, -15deg);
         @include buttons.button-primary;
     }
 

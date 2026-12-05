@@ -115,7 +115,7 @@
   }
 
   &__button {
-    @include buttons.button-base($font-size: 0.9rem, $skew: -15deg);
+    @include button-base(.9rem 1.75rem, .9rem, -15deg);
     @include button-primary;
     margin: 1rem 0;
     & > span {

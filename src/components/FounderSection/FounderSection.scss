@@ -1,5 +1,5 @@
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as buttons;
+@use '../../styles/Buttons.scss' as *;
 
 .founder {
     background: $color-stats-bg;
@@ -177,8 +177,8 @@
     }
 
     &__btn {
-        @include buttons.button-base($font-size: 0.9rem, $skew: -15deg);
-        @include buttons.button-secondary;
+        @include button-base(.9rem 1.75rem, .9rem, -15deg);
+        @include button-secondary;
 
         align-self: flex-start;
         margin-top: 0.5rem;
