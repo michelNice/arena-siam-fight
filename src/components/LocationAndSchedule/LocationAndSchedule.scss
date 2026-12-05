@@ -1,6 +1,5 @@
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as buttons;
-@use '../../styles/Mixins.scss' as *;
+@use '../../styles/Buttons.scss' as *;
 
 .location-and-schedule {
   background-color: $color-bg;
@@ -35,7 +34,7 @@
     gap: 2rem;
     padding: 1rem;
     margin: 0 auto;
-    
+
     @media (min-width: 768px) {
       flex-direction: row;
       align-items: stretch;
@@ -91,7 +90,7 @@
     border-radius: $radius-sm;
     overflow: hidden;
     border: 1px solid $color-border;
-    
+
     .leaflet-container {
       width: 100%;
       height: 100%;
@@ -101,9 +100,7 @@
 
   &__info {
     @media (min-width: 640px) {
-     
       @include flex-between(1rem);
-      
     }
   }
 
@@ -115,16 +112,9 @@
   }
 
   &__button {
-    @include buttons.button-base($font-size: 0.9rem, $skew: -15deg);
+    @include button-base(0.85rem 1.75rem, 0.9rem);
     @include button-primary;
-    margin: 1rem 0;
-    & > span {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.65rem;
-      letter-spacing: 1px;
-      transform: skewX(15deg);
-    }
+    margin: 0.7rem 0;
   }
 }
 
