@@ -55,12 +55,12 @@ const Navbar = () => {
         </ul>
 
         <div className="navbar__actions">
-            <button className="btn btn__primary">
-              <span className="btn__inner">ATLETA SIAM</span>
-            </button>
-       <button className="btn btn__secondary">
-         <span className="btn__inner">AULA EXPERIMENTAL</span>
-       </button>
+          <button className="btn btn__primary">
+            <span className="btn__inner">ATLETA SIAM</span>
+          </button>
+          <button className="btn btn__secondary">
+            <span className="btn__inner">AULA EXPERIMENTAL</span>
+          </button>
         </div>
 
         <div className="navbar__mobile-actions">
