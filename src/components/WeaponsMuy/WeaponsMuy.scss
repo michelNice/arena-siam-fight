@@ -106,6 +106,13 @@
             border-radius: $radius-sm;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
             border-left: 4px solid $color-primary;
+            clip-path: polygon(
+  0 0,
+  calc(100% - 20px) 0,
+  100% 20px,
+  100% 100%,
+  0 100%
+);
         }
     }
     @media (min-width: 992px) {
