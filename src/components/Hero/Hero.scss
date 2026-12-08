@@ -212,9 +212,8 @@
 
   &__btn {
     @include button-padrao;
-    transition: none;
     margin: 2rem 0;
-
+    
     &-inner {
       display: inline-flex;
       align-items: center;
