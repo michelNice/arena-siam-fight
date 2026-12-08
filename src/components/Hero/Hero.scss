@@ -1,7 +1,5 @@
-
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as * ;
-@use '../../styles/Mixins.scss' as mixins;
+@use '../../styles/Buttons.scss' as *;
 
 .hero {
   position: relative;
@@ -207,18 +205,14 @@
 
   /* Botões CTA */
   &__cta-group {
-    @include mixins.flex-center(row, 1.25rem);
-
+    @include flex-center(row, 1.25rem);
     width: 100%;
     max-width: 680px;
   }
 
   &__btn {
-        @include button-base(.9rem 1.75rem, .9rem, -15deg);
-
-    /* Mantém a transição original do Hero: nenhuma transição geral */
+    @include button-padrao;
     transition: none;
-
     margin: 2rem 0;
 
     &-inner {
@@ -228,25 +222,21 @@
       transform: skewX(14deg);
     }
 
-    /* Botão primário */
     &--primary {
-      @include button-base(.9rem 1.75rem, .9rem, -15deg);
       @include button-primary;
-     
 
       &:hover {
-        box-shadow: 0;
+        box-shadow: none;
       }
 
       &:active {
-        transform: skewX(-14deg) translateY(0);
+        transform: skewX(-15deg) translateY(0);
       }
     }
 
-    /* Botão secundário */
     &--secondary {
-      @include  button-secondary;
-        @include button-base(.9rem 1.75rem, .9rem, -15deg);
+      @include button-secondary;
+
       &:hover {
         border-color: $color-primary;
         color: $color-text;
@@ -258,7 +248,7 @@
       }
 
       &:active {
-        transform: skewX(-14deg) translateY(0);
+        transform: skewX(-15deg) translateY(0);
       }
     }
   }

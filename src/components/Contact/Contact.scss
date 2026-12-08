@@ -1,8 +1,7 @@
 @use '../../styles/Colors.scss' as *;
 @use '../../styles/Buttons.scss' as *;
-
 .contact {
-    background: $color-stats-bg; 
+  background: $color-stats-bg;
   color: $color-text;
   padding: 5rem 1.5rem;
   font-family: 'Inter', sans-serif;
@@ -150,7 +149,7 @@
 }
 
 .btn-skewed {
-  @include button-base(.9rem 1.75rem, .9rem, -15deg);
+  @include button-padrao;
   @include button-secondary;
 
   span {

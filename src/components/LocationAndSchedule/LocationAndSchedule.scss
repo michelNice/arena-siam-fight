@@ -1,6 +1,5 @@
 @use '../../styles/Colors.scss' as *;
 @use '../../styles/Buttons.scss' as buttons;
-@use '../../styles/Mixins.scss' as *;
 
 .location-and-schedule {
   background-color: $color-bg;
@@ -35,7 +34,7 @@
     gap: 2rem;
     padding: 1rem;
     margin: 0 auto;
-    
+
     @media (min-width: 768px) {
       flex-direction: row;
       align-items: stretch;
@@ -59,14 +58,14 @@
     list-style: none;
     padding: 0;
     margin: 0;
-    @include flex-center(column, 0.75rem, flex-start, flex-start);
+    @include buttons.flex-center(column, 0.75rem, flex-start, flex-start);
 
     li {
       font-size: clamp(1.1rem, 2vw, 1.4rem);
       font-weight: 800;
       color: $color-text;
       letter-spacing: 0.5px;
-      @include flex-center(row, 0.5rem, flex-start, center);
+      @include buttons.flex-center(row, 0.5rem, flex-start, center);
 
       &:first-child {
         color: $color-primary;
@@ -82,7 +81,7 @@
     border-radius: $radius-md;
     padding: 1.5rem;
     flex: 1;
-    @include flex-center(column, 1.5rem, center, stretch);
+    @include buttons.flex-center(column, 1.5rem, center, stretch);
   }
 
   &__map-container {
@@ -91,7 +90,7 @@
     border-radius: $radius-sm;
     overflow: hidden;
     border: 1px solid $color-border;
-    
+
     .leaflet-container {
       width: 100%;
       height: 100%;
@@ -101,9 +100,7 @@
 
   &__info {
     @media (min-width: 640px) {
-     
-      @include flex-between(1rem);
-      
+      @include buttons.flex-between(1rem);
     }
   }
 
@@ -115,9 +112,10 @@
   }
 
   &__button {
-    @include button-base(.9rem 1.75rem, .9rem, -15deg);
-    @include button-primary;
+    @include buttons.button-padrao;
+    @include buttons.button-primary;
     margin: 1rem 0;
+
     & > span {
       display: inline-flex;
       align-items: center;

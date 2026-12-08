@@ -56,11 +56,10 @@
   &__footer {
     margin-top: 1rem;
   }
-
-  &__btn {
-      @include button-base(.9rem 1.75rem, .9rem, -15deg);
-    @include button-primary;
-  }
+     &__btn {
+     @include button-padrao;
+     @include button-primary;
+   } 
 
   &__btn-inner {
     transform: skewX(14deg);

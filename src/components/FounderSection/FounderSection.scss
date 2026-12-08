@@ -177,7 +177,7 @@
     }
 
     &__btn {
-        @include button-base(.9rem 1.75rem, .9rem, -15deg);
+        @include button-padrao;
         @include button-secondary;
 
         align-self: flex-start;

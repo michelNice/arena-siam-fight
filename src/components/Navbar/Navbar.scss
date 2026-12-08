@@ -1,7 +1,5 @@
-
 @use '../../styles/Colors.scss' as *;
 @use '../../styles/Buttons.scss' as *;
-@use '../../styles/Mixins.scss' as mixins;
 .navbar {
   font-family: 'Oswald', sans-serif;
   &__showcase {
@@ -237,13 +235,9 @@
   &__bottom {display: none;}
 }
 
-.btn {
-  @include button-base(.9rem 1.75rem, .9rem, -15deg);
 
-  &__inner {
-    display: inline-block;
-    transform: skewX(15deg);
-  }
+.btn {
+  @include button-padrao;
 
   &__primary {
     @include button-primary;
@@ -253,6 +247,10 @@
     @include button-secondary;
   }
 }
+
+
+
+
 
 @media (max-width: 64rem) {
   .navbar {

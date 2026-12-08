@@ -1,6 +1,4 @@
-// src/styles/Buttons.scss
 @use './Colors.scss' as *;
-
 @mixin button-base(
   $padding: 0.6rem 1.4rem,
   $font-size: 0.7rem,
@@ -24,6 +22,16 @@
   transition: all 0.3s ease;
 }
 
+// Novo mixin
+@mixin button-padrao {
+  @include button-base(.9rem 1.75rem, .9rem, -15deg);
+
+  &__inner {
+    display: inline-block;
+    transform: skewX(15deg);
+  }
+}
+
 @mixin button-primary {
   background-color: $color-primary;
   color: $color-text;
@@ -41,7 +49,6 @@
     background-color: $color-secondary-hover;
   }
 }
-
 
 @mixin flex-center(
   $direction: row,
