@@ -28,7 +28,6 @@
     display: flex;
     gap: 1.5rem;
   }
-
   &__social-link {
     display: inline-flex;
     align-items: center;
@@ -46,7 +45,9 @@
       flex-shrink: 0;
     }
 
-    &:hover {opacity: 0.75;}
+    &:hover {
+      opacity: 0.75;
+    }
   }
 
   &__main {
