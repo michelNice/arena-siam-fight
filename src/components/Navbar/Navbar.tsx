@@ -9,6 +9,7 @@ import {
   FaTimes,
   FaUsers,
   FaEllipsisH,
+  FaInstagram
 } from 'react-icons/fa';
 
 const Navbar = () => {
@@ -31,9 +32,16 @@ const Navbar = () => {
         <p className="navbar__phone">📞 (81) 9987-7927</p>
 
         <div className="navbar__socials">
-          <a href="#" className="navbar__social-link">INSTAGRAM</a>
-          <a href="#" className="navbar__social-link">YOUTUBE</a>
-          <a href="#" className="navbar__social-link">FACEBOOK</a>
+          <a
+            href="https://www.instagram.com/arenasiamfight/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__social-link"
+          > 
+          <FaInstagram />
+            INSTAGRAM
+           
+          </a>
         </div>
       </div>
 
