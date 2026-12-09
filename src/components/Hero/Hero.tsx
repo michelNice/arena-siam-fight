@@ -15,10 +15,6 @@ const Hero: React.FC = () => {
           className="hero__bg-img"
         />
         <div className="hero__overlay-dark" />
-        <div className="hero__overlay-gradient" />
-        <div className="hero__overlay-vignette" />
-        <div className="hero__glow-red" />
-        <div className="hero__glow-blue" />
       </div>
 
       <div className="hero__container">
