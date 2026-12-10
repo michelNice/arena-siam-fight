@@ -6,7 +6,7 @@ function FounderSection(){
             <div className="founder__container">
                  <div className="founder__image-wrapper">
                      <span className="founder__tag">O Fundador</span>
-                     <div className="founder__img-box">
+                     <div className="founder__img-box"  data-aos="fade-right">
                         <img src={img} alt="Mestre Isaque Lima" className="founder__img" />
                             <div className="founder__img-badge">
                             <strong>ISAQUE LIMA</strong>
@@ -15,7 +15,7 @@ function FounderSection(){
                      </div>
                  </div>
             </div>
-            <div className='founder__content'>
+            <div className='founder__content' data-aos="fade-left">
                  <h2 className="founder__title">ISAQUE LIMA <span>MESTRE</span></h2>
                  <div className="founder__texts">
                     <p>
