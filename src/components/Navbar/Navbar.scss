@@ -14,7 +14,7 @@
     justify-content: space-between;
     align-items: center;
     box-sizing: border-box;
-    z-index: 990;
+    z-index: 1200;
 
     p {
       margin: 0;
@@ -46,7 +46,7 @@
     top: 0;
     left: 0;
     width: 100%;
-    z-index: 1000;
+    z-index: 1200;
     background-color: $color-bg;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.65);
@@ -186,7 +186,7 @@
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     border-bottom: 2px solid $color-primary;
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
-    z-index: 999;
+    z-index: 1250;
 
     opacity: 0;
     visibility: hidden;
@@ -267,7 +267,7 @@
     &__main {
       position: relative;
       padding: 0.75rem 1.5rem;
-      z-index: 1000;
+      z-index: 1200;
 
       .nav__logo {
         height: 50px;
@@ -294,7 +294,7 @@
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       justify-content: space-around;
       align-items: center;
-      z-index: 1000;
+      z-index: 1200;
       box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.65);
 
       .navbar__bottom-link {
