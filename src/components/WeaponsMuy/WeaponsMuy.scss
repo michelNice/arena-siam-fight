@@ -5,7 +5,7 @@
 .weapons-muy {
     padding: 3rem 1.5rem;
     color: $color-text;
-    background-color: $color-bg; 
+    background-color: $color-bg;
 
     &__container {
         max-width: 1200px;
@@ -57,12 +57,12 @@
         color: $color-text-muted;
         font-size: 1.1rem;
         line-height: 1.6;
-         font-weight:200;
+        font-weight: 200;
     }
 
     &__grid {
         display: grid;
-        grid-template-columns: 1fr; 
+        grid-template-columns: 1fr;
         gap: 12px;
         width: 100%;
         margin: 10px 0;
@@ -81,7 +81,10 @@
         &:hover {
             background-color: $color-surface-hover;
         }
-        span {font-size: 1.2rem;}
+
+        span {
+            font-size: 1.2rem;
+        }
     }
 
     &__btn {
@@ -98,30 +101,43 @@
     &__figure {
         margin: 0;
         width: 100%;
+        filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.5));
 
         img {
             width: 100%;
             height: auto;
             object-fit: cover;
-            border-radius: $radius-sm;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
             border-left: 4px solid $color-primary;
+            clip-path: polygon(
+                0 0,
+                calc(100% - 20px) 0,
+                100% 20px,
+                100% 100%,
+                0 100%
+            );
         }
     }
+
     @media (min-width: 992px) {
         padding: 5rem 1.5rem;
 
         &__container {
-            flex-direction: row; 
+            flex-direction: row;
             justify-content: space-between;
             align-items: center;
             gap: 40px;
         }
 
-        &__content {flex: 1;}
+        &__content {
+            flex: 1;
+        }
 
-        &__figure {flex: 1;}
+        &__figure {
+            flex: 1;
+        }
 
-        &__grid {grid-template-columns: repeat(2, 1fr); }
+        &__grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
     }
 }
