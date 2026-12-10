@@ -6,7 +6,7 @@ const Stats = () => {
         { number: '3+', label: 'TÍTULOS EXPRESSIVOS'},
         { number: '8X', label: 'CAMPEÃO BRASILEIRO' },
         { number: '40+', label: 'ANOS DO FUNDADOR GM ARTUR MARIANO' },
-        {number:'10+',label:'campeão estadual corrigir'}
+        {number:'10+',label:'CAMPEÃO ESTADUAL'}
     ]
     return(
         <section className="stats__section" id='sobre'>
