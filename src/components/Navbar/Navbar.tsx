@@ -9,6 +9,7 @@ import {
   FaTimes,
   FaUsers,
   FaEllipsisH,
+  FaInstagram
 } from 'react-icons/fa';
 
 const Navbar = () => {
@@ -29,14 +30,19 @@ const Navbar = () => {
       {/* 1. Faixa Superior (Showcase) - Rola naturalmente com a página */}
       <div className="navbar__showcase">
         <p className="navbar__phone">📞 (81) 9987-7927</p>
-
         <div className="navbar__socials">
-          <a href="#" className="navbar__social-link">INSTAGRAM</a>
-          <a href="#" className="navbar__social-link">YOUTUBE</a>
-          <a href="#" className="navbar__social-link">FACEBOOK</a>
+          <a
+            href="https://www.instagram.com/arenasiamfight/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__social-link"
+          >
+            <FaInstagram />
+            INSTAGRAM
+          </a>
         </div>
       </div>
-
+      
       {/* 2. Menu Principal - Fica sticky (fixo no topo) ao atingir top: 0 */}
       <header className="navbar__main">
         <img src={img} alt="Arena Siam Fight" className="nav__logo" />
