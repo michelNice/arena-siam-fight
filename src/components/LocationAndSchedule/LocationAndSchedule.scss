@@ -1,5 +1,6 @@
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as *;
+@use '../../styles/Mixins.scss' as *;
+@use '../../styles/Buttons.scss' as buttons;
 
 .location-and-schedule {
   background-color: $color-bg;
@@ -112,9 +113,17 @@
   }
 
   &__button {
-    @include button-base(0.85rem 1.75rem, 0.9rem);
-    @include button-primary;
-    margin: 0.7rem 0;
+    @include buttons.button-padrao;
+    @include buttons.button-primary;
+    margin: 1rem 0;
+
+    .btn__inner {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      letter-spacing: 1px;
+      transform: skewX(15deg);
+    }
   }
 }
 

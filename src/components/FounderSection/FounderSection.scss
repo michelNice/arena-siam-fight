@@ -177,15 +177,10 @@
     }
 
     &__btn {
-        @include buttons.button-base($font-size: 0.9rem, $skew: -15deg);
+        @include buttons.button-padrao;
         @include buttons.button-secondary;
 
         align-self: flex-start;
         margin-top: 0.5rem;
-    }
-
-    &__btn-inner {
-        display: inline-block;
-        transform: skewX(15deg);
     }
 }

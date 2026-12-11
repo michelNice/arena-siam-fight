@@ -1,7 +1,6 @@
-
 @use '../../styles/Colors.scss' as *;
+@use '../../styles/Mixins.scss' as *;
 @use '../../styles/Buttons.scss' as buttons;
-@use '../../styles/Mixins.scss' as mixins;
 
 .hero {
   position: relative;
@@ -207,45 +206,34 @@
 
   /* Botões CTA */
   &__cta-group {
-    @include mixins.flex-center(row, 1.25rem);
-
+    @include flex-center(row, 1.25rem);
     width: 100%;
     max-width: 680px;
   }
 
   &__btn {
-    @include buttons.button-base(
-      0.95rem 1.8rem,
-      clamp(0.82rem, 2.2vw, 0.95rem),
-      -14deg
-    );
-
-    /* Mantém a transição original do Hero: nenhuma transição geral */
-    transition: none;
-
+    @include buttons.button-padrao;
     margin: 2rem 0;
 
-    &-inner {
+    .btn__inner {
       display: inline-flex;
       align-items: center;
       gap: 0.65rem;
-      transform: skewX(14deg);
+      transform: skewX(15deg);
     }
 
-    /* Botão primário */
     &--primary {
       @include buttons.button-primary;
 
       &:hover {
-        box-shadow: 0;
+        box-shadow: none;
       }
 
       &:active {
-        transform: skewX(-14deg) translateY(0);
+        transform: skewX(-15deg);
       }
     }
 
-    /* Botão secundário */
     &--secondary {
       @include buttons.button-secondary;
 
@@ -260,7 +248,7 @@
       }
 
       &:active {
-        transform: skewX(-14deg) translateY(0);
+        transform: skewX(-15deg) translateY(0);
       }
     }
   }
@@ -410,7 +398,7 @@
       width: 100%;
       padding: 0.65rem 0.8rem;
 
-      &-inner {
+      .btn__inner {
         font-size: 0.72rem;
         letter-spacing: 1px;
       }
@@ -430,7 +418,7 @@
       letter-spacing: 0.8px;
     }
 
-    &__btn-inner {
+    .btn__inner {
       font-size: 0.74rem;
     }
   }
