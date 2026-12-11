@@ -14,6 +14,7 @@ import {
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = () => setMenuOpen(false);
+
   const menuItems = [
     { id: 1, label: 'HOME', href: '/', active: true },
     { id: 2, label: 'SOBRE NÓS', href: '/sobre-nos', active: false },
@@ -21,6 +22,7 @@ const Navbar = () => {
     { id: 4, label: 'GALERIA', href: '/galeria', active: false },
     { id: 5, label: 'NOTÍCIAS', href: '/noticias', active: false },
   ];
+
   return (
     <>
       {/* 1. Faixa Superior (Showcase) - Rola naturalmente com a página */}
@@ -28,15 +30,9 @@ const Navbar = () => {
         <p className="navbar__phone">📞 (81) 9987-7927</p>
 
         <div className="navbar__socials">
-          <a href="#" className="navbar__social-link">
-            INSTAGRAM
-          </a>
-          <a href="#" className="navbar__social-link">
-            YOUTUBE
-          </a>
-          <a href="#" className="navbar__social-link">
-            FACEBOOK
-          </a>
+          <a href="#" className="navbar__social-link">INSTAGRAM</a>
+          <a href="#" className="navbar__social-link">YOUTUBE</a>
+          <a href="#" className="navbar__social-link">FACEBOOK</a>
         </div>
       </div>
 
