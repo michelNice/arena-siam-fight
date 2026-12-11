@@ -1,4 +1,5 @@
 @use '../../styles/Colors.scss' as *;
+@use '../../styles/Mixins.scss' as *;
 @use '../../styles/Buttons.scss' as buttons;
 
 .weapons-muy {
@@ -10,24 +11,24 @@
     max-width: 1200px;
     margin: 0 auto;
     width: 100%;
-    @include buttons.flex-column-center(30px);
+    @include flex-column-center(30px);
     align-items: flex-start;
   }
 
   &__content {
     width: 100%;
-    @include buttons.flex-column-center(25px);
+    @include flex-column-center(25px);
     align-items: flex-start;
   }
 
   &__article {
     width: 100%;
-    @include buttons.flex-column-center(20px);
+    @include flex-column-center(20px);
     align-items: flex-start;
   }
 
   &__header {
-    @include buttons.flex-column-center(8px);
+    @include flex-column-center(8px);
     align-items: flex-start;
   }
 
@@ -48,7 +49,7 @@
 
   &__body {
     width: 100%;
-    @include buttons.flex-column-center(20px);
+    @include flex-column-center(20px);
     align-items: flex-start;
   }
 
@@ -74,7 +75,7 @@
     border-radius: $radius-sm;
     font-size: 0.85rem;
     letter-spacing: 1px;
-    @include buttons.flex-center(row, 12px, flex-start, center);
+    @include flex-center(row, 12px, flex-start, center);
     transition: background-color $transition-default;
 
     &:hover {
@@ -89,12 +90,10 @@
   &__btn {
     @include buttons.button-padrao;
     @include buttons.button-primary;
-  }
 
-  &__btn-inner {
-    letter-spacing: 1px;
-    display: inline-block;
-    transform: skewX(15deg);
+    .btn__inner {
+      letter-spacing: 1px;
+    }
   }
 
   &__figure {
