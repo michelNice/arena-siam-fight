@@ -147,13 +147,12 @@ Mensagem: ${formData.message}`;
               onChange={handleChange}
               required
             />
-
             <button
-              type="submit"
-              className="btn-skewed btn-skewed--full"
-            >
-              <span>Mandar mensagem</span>
-            </button>
+            type="submit"
+            className="btn-skewed btn-skewed--full"
+          >
+            <span className="btn__inner">Mandar mensagem</span>
+          </button>
           </form>
         </div>
       </div>

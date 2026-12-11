@@ -1,5 +1,6 @@
-@use '../../styles/Buttons.scss' as *;
+@use '../../styles/Mixins.scss' as *;
 @use '../../styles/Colors.scss' as *;
+
 .stats__section{
     background: $color-stats-bg;
     width: 100%;

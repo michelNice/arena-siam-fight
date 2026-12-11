@@ -1,5 +1,7 @@
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as *;
+@use '../../styles/Mixins.scss' as *;
+@use '../../styles/Buttons.scss' as buttons;
+
 .contact {
   background: $color-stats-bg;
   color: $color-text;
@@ -149,13 +151,8 @@
 }
 
 .btn-skewed {
-  @include button-padrao;
-  @include button-secondary;
-
-  span {
-    display: inline-block;
-    transform: skewX(15deg);
-  }
+  @include buttons.button-padrao;
+  @include buttons.button-secondary;
 
   &--full {
     width: 100%;

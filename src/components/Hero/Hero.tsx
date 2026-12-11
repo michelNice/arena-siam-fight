@@ -42,13 +42,12 @@ const Hero: React.FC = () => {
             Supere seus limites físicos e mentais no maior centro de treinamento
             de Muay Thai da região. Metodologia autêntica, professores renomados.
           </p>
-         
           <div className="hero__cta-group">
             <a
               href="#aula-experimental"
               className="hero__btn hero__btn--primary"
             >
-              <span className="hero__btn-inner">
+              <span className="btn__inner">
                 AGENDE UMA AULA EXPERIMENTAL
               </span>
             </a>
@@ -57,7 +56,7 @@ const Hero: React.FC = () => {
               href="#sobre-nos"
               className="hero__btn hero__btn--secondary"
             >
-              <span className="hero__btn-inner">
+              <span className="btn__inner">
                 CONHEÇA A ACADEMIA
               </span>
             </a>

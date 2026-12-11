@@ -64,13 +64,13 @@ function LocationAndSchedule() {
               <br />
               {FULL_ADDRESS}
             </p>
-            <button
-              type="button"
-              className="location-and-schedule__button"
-              onClick={handleDirectionsClick}
-            >
-              <span>COMO CHEGAR</span>
-            </button>
+             <button
+                type="button"
+                className="location-and-schedule__button"
+                onClick={handleDirectionsClick}
+              >
+                <span className="btn__inner">COMO CHEGAR</span>
+              </button>
           </div>
         </div>
       </div>

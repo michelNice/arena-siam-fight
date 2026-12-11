@@ -1,4 +1,5 @@
 @use '../../styles/Colors.scss' as *;
+@use '../../styles/Mixins.scss' as *;
 @use '../../styles/Buttons.scss' as buttons;
 
 .location-and-schedule {
@@ -58,14 +59,14 @@
     list-style: none;
     padding: 0;
     margin: 0;
-    @include buttons.flex-center(column, 0.75rem, flex-start, flex-start);
+    @include flex-center(column, 0.75rem, flex-start, flex-start);
 
     li {
       font-size: clamp(1.1rem, 2vw, 1.4rem);
       font-weight: 800;
       color: $color-text;
       letter-spacing: 0.5px;
-      @include buttons.flex-center(row, 0.5rem, flex-start, center);
+      @include flex-center(row, 0.5rem, flex-start, center);
 
       &:first-child {
         color: $color-primary;
@@ -81,7 +82,7 @@
     border-radius: $radius-md;
     padding: 1.5rem;
     flex: 1;
-    @include buttons.flex-center(column, 1.5rem, center, stretch);
+    @include flex-center(column, 1.5rem, center, stretch);
   }
 
   &__map-container {
@@ -100,7 +101,7 @@
 
   &__info {
     @media (min-width: 640px) {
-      @include buttons.flex-between(1rem);
+      @include flex-between(1rem);
     }
   }
 
@@ -116,7 +117,7 @@
     @include buttons.button-primary;
     margin: 1rem 0;
 
-    & > span {
+    .btn__inner {
       display: inline-flex;
       align-items: center;
       gap: 0.65rem;

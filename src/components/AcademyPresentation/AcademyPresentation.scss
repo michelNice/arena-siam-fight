@@ -1,5 +1,5 @@
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as *;
+@use '../../styles/Buttons.scss' as buttons;
 
 .AcademyPresentation {
   background: $color-bg;
@@ -56,17 +56,10 @@
   &__footer {
     margin-top: 1rem;
   }
-     &__btn {
-     @include button-padrao;
-     @include button-primary;
-   } 
 
-  &__btn-inner {
-    transform: skewX(14deg);
-    display: inline-flex;
-    align-items: center;
-    gap: 0.65rem;
-    letter-spacing: 1px;
+  &__btn {
+    @include buttons.button-padrao;
+    @include buttons.button-primary;
   }
 
   &__image-wrapper {
@@ -80,12 +73,12 @@
       height: auto;
       object-fit: cover;
       clip-path: polygon(
-        0 0,      
+        0 0,
         calc(100% - 20px) 0,
-        100% 20px,   
-        100% 100%,   
-        20px 100%,  
-        0 calc(100% - 20px) 
+        100% 20px,
+        100% 100%,
+        20px 100%,
+        0 calc(100% - 20px)
       );
     }
   }
