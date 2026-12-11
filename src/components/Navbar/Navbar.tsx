@@ -9,7 +9,6 @@ import {
   FaTimes,
   FaUsers,
   FaEllipsisH,
-  FaInstagram,
 } from 'react-icons/fa';
 
 const Navbar = () => {
@@ -30,8 +29,13 @@ const Navbar = () => {
 
         <div className="navbar__socials">
           <a href="#" className="navbar__social-link">
-            <FaInstagram />
             INSTAGRAM
+          </a>
+          <a href="#" className="navbar__social-link">
+            YOUTUBE
+          </a>
+          <a href="#" className="navbar__social-link">
+            FACEBOOK
           </a>
         </div>
       </div>
