@@ -1,3 +1,4 @@
+
 @use '../../styles/Colors.scss' as *;
 @use '../../styles/Mixins.scss' as *;
 @use '../../styles/Buttons.scss' as buttons;
@@ -170,8 +171,6 @@
   }
 
   &__cta-group {
-    @include mixins.flex-center(row, 1.25rem);
-
     @include flex-center(row, 1.25rem);
 
     width: 100%;
