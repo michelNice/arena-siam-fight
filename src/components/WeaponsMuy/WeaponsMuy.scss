@@ -1,6 +1,6 @@
 @use '../../styles/Colors.scss' as *;
-@use '../../styles/Buttons.scss' as buttons;
 @use '../../styles/Mixins.scss' as *;
+@use '../../styles/Buttons.scss' as buttons;
 
 .weapons-muy {
     padding: 3rem 1.5rem;
@@ -27,31 +27,33 @@
         align-items: flex-start;
     }
 
-    &__header {
-        @include flex-column-center(8px);
-        align-items: flex-start;
+    span {
+      font-size: 1.2rem;
     }
+  }
 
-    &__subtitle {
-        color: $color-primary;
-        font-size: 0.9rem;
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-    }
+  &__btn {
+    @include buttons.button-padrao;
+    @include buttons.button-primary;
 
-    &__title {
-        font-size: clamp(2rem, 4vw, 3rem);
-        font-weight: 900;
-        line-height: 1.1;
-        letter-spacing: 1px;
+    .btn__inner {
+      letter-spacing: 1px;
     }
+  }
 
-    &__body {
-        width: 100%;
-        @include flex-column-center(20px);
-        align-items: flex-start;
+  &__figure {
+    margin: 0;
+    width: 100%;
+
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: $radius-sm;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      border-left: 4px solid $color-primary;
     }
+  }
 
     &__text {
         color: $color-text-muted;
@@ -92,10 +94,8 @@
         @include buttons.button-primary;
     }
 
-    &__btn-inner {
-        transform: skewX(15deg);
-        display: inline-block;
-        letter-spacing: 1px;
+    &__content {
+      flex: 1;
     }
 
     &__figure {
@@ -140,4 +140,5 @@
             grid-template-columns: repeat(2, 1fr);
         }
     }
+  }
 }

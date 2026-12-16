@@ -38,10 +38,10 @@ function WeaponsMuy() {
                     </article>
 
                     <a href="#sobre-nos" className="weapons-muy__btn">
-                        <span className="weapons-muy__btn-inner">
+                        <span className="btn__inner">
                             CONHEÇA A ACADEMIA
                         </span>
-                    </a>
+                     </a>
                 </div>
 
                 <figure className="weapons-muy__figure">
