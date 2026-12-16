@@ -1,6 +1,6 @@
 @use '../../styles/Colors.scss' as *;
+@use '../../styles/Mixins.scss' as *;
 @use '../../styles/Buttons.scss' as buttons;
-@use '../../styles/Mixins.scss' as mixins;
 
 .hero {
   position: relative;
@@ -171,6 +171,9 @@
 
   &__cta-group {
     @include mixins.flex-center(row, 1.25rem);
+
+    @include flex-center(row, 1.25rem);
+
     width: 100%;
     max-width: 680px;
   }
@@ -182,13 +185,14 @@
       -14deg
     );
     transition: none;
+    @include buttons.button-padrao;
     margin: 2rem 0;
 
-    &-inner {
+    .btn__inner {
       display: inline-flex;
       align-items: center;
       gap: 0.65rem;
-      transform: skewX(14deg);
+      transform: skewX(15deg);
     }
 
     &--primary {
@@ -199,7 +203,7 @@
       }
 
       &:active {
-        transform: skewX(-14deg) translateY(0);
+        transform: skewX(-15deg);
       }
     }
 
@@ -217,7 +221,7 @@
       }
 
       &:active {
-        transform: skewX(-14deg) translateY(0);
+        transform: skewX(-15deg) translateY(0);
       }
     }
   }
@@ -352,7 +356,7 @@
       width: 100%;
       padding: 0.65rem 0.8rem;
 
-      &-inner {
+      .btn__inner {
         font-size: 0.72rem;
         letter-spacing: 1px;
       }
@@ -367,7 +371,7 @@
       letter-spacing: 0.5px;
     }
 
-    &__btn-inner {
+    .btn__inner {
       font-size: 0.74rem;
     }
   }

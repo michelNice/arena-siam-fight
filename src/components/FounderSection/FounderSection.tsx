@@ -31,9 +31,9 @@ function FounderSection(){
                         </p>
                  </blockquote>
                  <a href="#contato" className="founder__btn">
-                        <span className='founder__btn-inner'>
-                           Ver Trajetória Completa 
-                        </span>
+                    <span className="btn__inner">
+                        Ver Trajetória Completa
+                    </span>
                   </a>
             </div>
         </section>
