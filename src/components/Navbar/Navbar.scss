@@ -242,9 +242,8 @@
   }
 }
 
-/* Botões compartilhados */
 .btn {
-  @include buttons.button-base();
+  @include buttons.button-padrao;
 
   &__primary {
     @include buttons.button-primary;
@@ -252,7 +251,7 @@
 
   &__secondary {
     @include buttons.button-secondary;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.25);
   }
 }
 

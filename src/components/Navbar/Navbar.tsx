@@ -55,10 +55,10 @@ const Navbar = () => {
 
         <div className="navbar__actions">
           <button className="btn btn__primary">
-            ATLETA SIAM
+            <span className="btn__inner">ATLETA SIAM</span>
           </button>
           <button className="btn btn__secondary">
-            AULA EXPERIMENTAL
+            <span className="btn__inner">AULA EXPERIMENTAL</span>
           </button>
         </div>
 

@@ -1,4 +1,3 @@
-// src/styles/Buttons.scss
 @use './Colors.scss' as *;
 
 @mixin button-base(
@@ -24,6 +23,10 @@
   transition: all 0.3s ease;
 }
 
+@mixin button-padrao {
+  @include button-base(0.9rem 1.75rem, 0.9rem, -15deg);
+}
+
 @mixin button-primary {
   background-color: $color-primary;
   color: $color-text;
@@ -42,27 +45,7 @@
   }
 }
 
-
-@mixin flex-center(
-  $direction: row,
-  $gap: 0,
-  $justify: center,
-  $align: center
-) {
-  display: flex;
-  flex-direction: $direction;
-  justify-content: $justify;
-  align-items: $align;
-  gap: $gap;
-}
-
-@mixin flex-between($gap: 0) {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: $gap;
-}
-
-@mixin flex-column-center($gap: 0) {
-  @include flex-center(column, $gap, center, center);
+.btn__inner {
+  display: inline-block;
+  transform: skewX(15deg);
 }
