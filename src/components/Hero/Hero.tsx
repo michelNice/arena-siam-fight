@@ -15,6 +15,7 @@ const Hero: React.FC = () => {
           className="hero__bg-img"
         />
         <div className="hero__overlay-dark" />
+        <div className="hero__glow-red" />
       </div>
 
       <div className="hero__container">
@@ -47,13 +48,13 @@ const Hero: React.FC = () => {
 
             <div className="hero__cta-group">
               <a href="#aula-experimental" className="hero__btn hero__btn--primary">
-                <span className="hero__btn-inner">
+                <span className="btn__inner">
                   AGENDE UMA AULA EXPERIMENTAL
                 </span>
               </a>
 
               <a href="#sobre-nos" className="hero__btn hero__btn--secondary">
-                <span className="hero__btn-inner">
+                <span className="btn__inner">
                   CONHEÇA A ACADEMIA
                 </span>
               </a>
