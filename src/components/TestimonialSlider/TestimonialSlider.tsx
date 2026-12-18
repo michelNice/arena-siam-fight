@@ -1,3 +1,4 @@
+
 import './TestimonialSlider.scss';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation, Pagination, Autoplay } from 'swiper/modules';
@@ -14,13 +15,14 @@ interface Testimonial {
   testimonial: string;
   rating: number;
 }
+
 function TestimonialSlider() {
   const testimonials: Testimonial[] = [
     {
       id: 1,
       name: "Lucas Mendes",
       role: "Aluno há 2 anos",
-      testimonial: "Treinar na Arena Siam Fight mudou completamente a minha rotina e a minha disposição no dia a dia. Antes de começar, eu buscava apenas uma atividade física para sair do sedentarismo",
+      testimonial: "Treinar na Arena Siam Fight mudou completamente a minha rotina e a minha disposição no dia a dia. Antes de começar, eu buscava apenas uma atividade física para sair do sedentarismo.",
       rating: 5
     },
     {
@@ -56,9 +58,15 @@ function TestimonialSlider() {
   return (
     <section className="testimonial-slider" id="depoimentos">
       <div className="testimonial-slider__container">
-        <header className="testimonial-slider__header">
-          <span className="testimonial-slider__subtitle">Depoimentos</span>
-          <h2 className="testimonial-slider__title">O QUE NOSSOS ALUNOS FALAM</h2>
+
+        <header className="testimonial-slider__header"data-aos="fade-up" >
+          <span className="testimonial-slider__subtitle">
+            Depoimentos
+          </span>
+
+          <h2 className="testimonial-slider__title">
+            O QUE NOSSOS ALUNOS FALAM
+          </h2>
         </header>
 
         <div className="testimonial-slider__wrapper-swiper">
@@ -71,7 +79,10 @@ function TestimonialSlider() {
               clickable: true,
             }}
             navigation={false}
-            autoplay={{ delay: 4000, disableOnInteraction: false }}
+            autoplay={{
+              delay: 4000,
+              disableOnInteraction: false
+            }}
             breakpoints={{
               768: {
                 slidesPerView: 2,
@@ -86,18 +97,34 @@ function TestimonialSlider() {
             }}
             className="testimonial-slider__swiper"
           >
-            {testimonials.map((item) => (
+            {testimonials.map((item, index) => (
               <SwiperSlide key={item.id}>
-                <div className="testimonial-card">
+                <div
+                  className="testimonial-card"
+                  data-aos="fade-up"
+                  data-aos-delay={index * 200}
+                >
                   <div className="testimonial-card__stars">
                     {[...Array(item.rating)].map((_, index) => (
-                      <FaStar key={index} className="testimonial-card__star-icon" />
+                      <FaStar
+                        key={index}
+                        className="testimonial-card__star-icon"
+                      />
                     ))}
                   </div>
-                  <p className="testimonial-card__text">"{item.testimonial}"</p>
+
+                  <p className="testimonial-card__text">
+                    "{item.testimonial}"
+                  </p>
+
                   <div className="testimonial-card__info">
-                    <h3 className="testimonial-card__name">{item.name}</h3>
-                    <span className="testimonial-card__role">{item.role}</span>
+                    <h3 className="testimonial-card__name">
+                      {item.name}
+                    </h3>
+
+                    <span className="testimonial-card__role">
+                      {item.role}
+                    </span>
                   </div>
                 </div>
               </SwiperSlide>
@@ -106,6 +133,7 @@ function TestimonialSlider() {
 
           <div className="testimonial-slider__pagination" />
         </div>
+
       </div>
     </section>
   );
