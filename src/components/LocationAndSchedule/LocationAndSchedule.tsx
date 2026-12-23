@@ -27,20 +27,20 @@ function LocationAndSchedule() {
 
   return (
     <section className="location-and-schedule">
-      <div className="location-and-schedule__header">
+      <div className="location-and-schedule__header" data-aos="fade-up">
         <span className="location-and-schedule__main-subtitle">Horários & Localização</span>
         <h2 className="location-and-schedule__title">Nosso Local</h2>
       </div>
 
       <div className="location-and-schedule__container">
-        <div className="location-and-schedule__details">
+        <div className="location-and-schedule__details" data-aos="fade-right">
           <ul className="location-and-schedule__features">
             <li>✓ SEG, QUA, SEX</li>
             <li>✓ 06:00 - 07:00</li>
             <li>✓ 20:30 - 21:50</li>
           </ul>
         </div>
-        <div className="location-and-schedule__map-block">
+        <div className="location-and-schedule__map-block" data-aos="fade-left">
           <div className="location-and-schedule__map-container">
             <MapContainer
               center={position}

@@ -1,3 +1,4 @@
+
 @use '../../styles/Colors.scss' as *;
 @use '../../styles/Mixins.scss' as *;
 @use '../../styles/Buttons.scss' as buttons;
@@ -14,7 +15,6 @@
   overflow: hidden;
   background-color: #0D0D0D;
   color: $color-text;
-  font-family: 'Oswald', sans-serif;
   box-sizing: border-box;
   padding: 5rem 1.5rem 4rem;
 
@@ -42,16 +42,6 @@
     background: rgba(13, 13, 13, 0.681);
   }
 
-  &__overlay-gradient {
-    position: absolute;
-    inset: 0;
-  }
-
-  &__overlay-vignette {
-    position: absolute;
-    inset: 0;
-  }
-
   &__glow-red {
     position: absolute;
     top: 20%;
@@ -66,15 +56,6 @@
     filter: blur(40px);
   }
 
-  &__glow-blue {
-    position: absolute;
-    top: 25%;
-    right: -5%;
-    width: 480px;
-    height: 480px;
-  }
-
-  /* Container principal */
   &__container {
     position: relative;
     z-index: 2;
@@ -97,23 +78,29 @@
   &__badge {
     display: inline-flex;
     align-items: center;
+    text-align: center;
+    max-width: 100%;
     padding: 0.35rem 1.2rem;
     background: rgba(209, 0, 0, 0.12);
     border: 1px solid rgba(209, 0, 0, 0.45);
     border-radius: 2px;
+    margin-inline: auto;
     margin-bottom: 1.4rem;
     backdrop-filter: blur(6px);
     box-shadow: 0 0 15px rgba(209, 0, 0, 0.25);
+    box-sizing: border-box;
   }
 
   &__badge-text {
-    font-size: clamp(0.68rem, 2vw, 0.82rem);
+    display: block;
+    text-align: center;
+    font-size: clamp(0.65rem, 1.8vw, 0.82rem);
     font-weight: 600;
-    letter-spacing: 2.2px;
+    letter-spacing: 1.6px;
+    line-height: 1.35;
     text-transform: uppercase;
   }
 
-  /* Logo */
   &__logo-wrap {
     margin-bottom: 0.8rem;
     display: flex;
@@ -135,10 +122,10 @@
     }
   }
 
-  /* Linha de autenticidade */
   &__sub-badge {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 0.85rem;
     margin-bottom: 1.2rem;
 
@@ -163,28 +150,6 @@
     }
   }
 
-  &__title {
-    margin: 0;
-    padding: 0;
-    font-size: 2.5rem;
-    font-weight: 800;
-    line-height: 1.15;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    max-width: 100%;
-  }
-
-  &__br-desktop {
-    display: block;
-  }
-
-  &__highlight {
-    display: inline-block;
-    font-weight: 900;
-    position: relative;
-  }
-
-  /* Descrição */
   &__description {
     font-family:
       -apple-system,
@@ -204,7 +169,6 @@
     font-weight: 400;
   }
 
-  /* Botões CTA */
   &__cta-group {
     @include flex-center(row, 1.25rem);
     width: 100%;
@@ -253,7 +217,6 @@
     }
   }
 
-  /* Indicador de rolagem */
   &__scroll-indicator {
     position: absolute;
     bottom: 1.25rem;
@@ -303,7 +266,6 @@
   }
 }
 
-/* Tablet */
 @media (max-width: 48rem) {
   .hero {
     min-height: calc(100vh - 4.5rem);
@@ -316,14 +278,6 @@
 
     &__logo {
       height: 75px;
-    }
-
-    &__title {
-      max-width: 100%;
-    }
-
-    &__br-desktop {
-      display: inline;
     }
 
     &__description {
@@ -346,17 +300,17 @@
   }
 }
 
-/* Mobile */
 @media (max-width: 30rem) {
   .hero {
     padding: 2.5rem 1.25rem 4.5rem;
 
     &__badge {
-      padding: 0.25rem 0.65rem;
+      padding: 0.3rem 0.75rem;
       margin-bottom: 0.8rem;
 
       &-text {
-        letter-spacing: 1.2px;
+        font-size: 0.65rem;
+        letter-spacing: 0.8px;
       }
     }
 
@@ -375,11 +329,6 @@
       &-label {
         letter-spacing: 2px;
       }
-    }
-
-    &__title {
-      font-size: clamp(1.5rem, 7.5vw, 2.1rem);
-      line-height: 1.18;
     }
 
     &__description {
@@ -406,16 +355,11 @@
   }
 }
 
-/* Telas muito estreitas */
 @media (max-width: 21rem) {
   .hero {
-    &__title {
-      font-size: 1.4rem;
-    }
-
     &__badge-text {
-      font-size: 0.6rem;
-      letter-spacing: 0.8px;
+      font-size: 0.58rem;
+      letter-spacing: 0.5px;
     }
 
     .btn__inner {
