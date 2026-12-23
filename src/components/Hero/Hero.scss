@@ -177,14 +177,6 @@
 
   &__btn {
     @include buttons.button-padrao;
-
-    @include buttons.button-base(
-      0.95rem 1.8rem,
-      clamp(0.82rem, 2.2vw, 0.95rem),
-      -14deg
-    );
-
-    transition: none;
     margin: 2rem 0;
 
     .btn__inner {
